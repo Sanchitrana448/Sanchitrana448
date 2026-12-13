@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://sanchitrana448.github.io">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/sanchit--rana">LinkedIn</a> ·
   <a href="https://github.com/Sanchitrana448?tab=repositories">All repositories</a>
 </p>
@@ -33,7 +34,7 @@ Every project has a live demo, CI on every push, and a one-command evaluation th
 
 - **Problem:** OCR errors such as `$24.50` read as `$2450` look like valid data, so they pass silently.
 - **What I built:** OCR, classification and field extraction with a confidence score per field, validation rules, and a human review step.
-- **Result:** across 32 generated documents, including blurred and downscaled scans, 0 wrong totals or dates were returned without being sent to review.
+- **Result:** across 35 generated documents, including blurred and downscaled scans and receipts paid in cash, 0 wrong totals or dates were returned without being sent to review.
 - **Honest limit:** extractors are rules, so unusual layouts will fail. A layout-aware model is the next step.
 
 ### 3. MLForge: a churn pipeline with the parts that usually get skipped
